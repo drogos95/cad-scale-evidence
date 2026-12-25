@@ -1,0 +1,31 @@
+{
+  "insunits": 14,
+  "controls": [
+    {
+      "id": "width",
+      "from": [
+        10,
+        5
+      ],
+      "to": [
+        94,
+        5
+      ],
+      "known": 8.4,
+      "unit": "m"
+    },
+    {
+      "id": "depth",
+      "from": [
+        10,
+        5
+      ],
+      "to": [
+        10,
+        65
+      ],
+      "known": 603,
+      "unit": "cm"
+    }
+  ]
+}
